@@ -6,11 +6,22 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alex0775edu&label=Profile%20views&color=0e75b6&style=flat" alt="alex0775edu" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/aditya-kumar-cse/](https://www.linkedin.com/in/aditya-kumar-cse/)
+- 👨‍💻 Projects are listed below, and on [LinkedIn](https://www.linkedin.com/in/aditya-kumar-cse/)
 
 - 📫 How to reach me **aaditya0775@gmail.com**
 
 - ⚡ Fun fact **I am funny**
+
+
+<h3 align="left">Projects:</h3>
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **SkillSum Attendance** | Attendance and student records app for schools, colleges and coaching institutes. Android APK plus a web version. | [Live web app](https://attendance-system-five-fawn.vercel.app) · [APK releases](https://github.com/Alex0775edu/SkillSum-Attendance-Releases) · [Source](https://github.com/Alex0775edu/skillsumAMS) |
+| **SkillSum ResultSetu** | Bulk academic result processing tool for colleges and polytechnics (FastAPI + vanilla JS, MIT). | [Live app](https://skillsumresultsetu.vercel.app) · [Source](https://github.com/Alex0775edu/skillsum_resultsetu) |
+| **Dhurandhar LMS** | Learning management system: PHP 8 + MySQL backend, separate HTML/Bootstrap front end. | [Backend](https://github.com/Alex0775edu/MAIN_LMS) · [Front end](https://github.com/Alex0775edu/LMS) |
+| **EMS** | Role-based education management system for schools, colleges and coaching centres (Django). | [Source](https://github.com/Alex0775edu/EMS-AADITECH) |
+| **ALEX** | Personal voice assistant for the desktop: speech, screen reading and computer control (Python, Gemini Live API). | [Source](https://github.com/Alex0775edu/alex-agent) |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
