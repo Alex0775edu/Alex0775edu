@@ -4,9 +4,9 @@ I write the software a school actually runs on: attendance registers, result she
 
 Two of the tools below are live and in use. Everything linked here opens.
 
-<p align="center"><img src="streak.svg" width="100%" alt="Contribution activity: 8 day current streak, 8 day longest streak, 196 public contributions in the last 12 months. Snapshot taken 26 December 2026."></p>
+<p align="center"><img src="streak.svg" width="100%" alt="Contribution activity: current streak, longest streak and public contributions in the last 12 months, refreshed daily."></p>
 
-<sub>Those numbers are a snapshot taken on 26 December 2026, not a live feed. The live graph is at the bottom of this page.</sub>
+<sub>That block redraws itself once a day from GitHub's own contribution data. The live graph is at the bottom of this page.</sub>
 
 ## Looking for
 
