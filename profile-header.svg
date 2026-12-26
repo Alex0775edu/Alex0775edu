@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Aditya Kumar, diploma in computer science 2027. Builds attendance, result and student-record software for schools and colleges.">
+  <title>Aditya Kumar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1017"/>
+      <stop offset="0.55" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#0d1a1f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#1fd0e6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#1fd0e6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8fb3c4" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <style>
+      .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; letter-spacing: 2.6px; fill: #3ecfe6; }
+      .name { font-family: Inter, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; font-size: 58px; font-weight: 600; letter-spacing: -0.5px; fill: #f3f7fa; }
+      .sub { font-family: Inter, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; font-size: 21px; fill: #a7b7c4; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 12.5px; letter-spacing: 1.1px; fill: #74879a; }
+      .rule { stroke: #2ec8de; stroke-width: 1.6; fill: none; stroke-dasharray: 1072; stroke-dashoffset: 1072; animation: draw 2.6s cubic-bezier(.22,.61,.36,1) 0.25s forwards; }
+      .dot { fill: #2ec8de; animation: pulse 3.4s ease-in-out 2.6s infinite; opacity: 0; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .rule { animation: none; stroke-dashoffset: 0; }
+        .dot { animation: none; opacity: 0.8; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="none" stroke="#1d2b36" stroke-width="1"/>
+
+  <text class="label" x="64" y="58">DIPLOMA IN COMPUTER SCIENCE &#183; 2027</text>
+  <text class="name" x="64" y="126">Aditya Kumar</text>
+  <text class="sub" x="64" y="166">I build the record-keeping software schools actually run on.</text>
+
+  <line x1="64" y1="204" x2="1136" y2="204" stroke="#1d2b36" stroke-width="1.6"/>
+  <line class="rule" x1="64" y1="204" x2="1136" y2="204"/>
+  <circle class="dot" cx="1136" cy="204" r="3.4"/>
+
+  <text class="mono" x="64" y="240">PHP &#183; PYTHON &#183; DJANGO &#183; FASTAPI &#183; MYSQL &#183; JAVASCRIPT</text>
+</svg>
