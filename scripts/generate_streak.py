@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Regenerate streak.svg from GitHub's own contribution data.
 
-Reads the last 12 months of contributions for the account that owns the token
-(GraphQL contributionsCollection on the viewer), then draws the panel used on
-the profile README: current streak, longest streak, total public contributions
-and a 30-day sparkline, in the same palette and type as profile-header.svg.
+Reads the last 12 months of contributions for the repository owner (GraphQL
+contributionsCollection on the user), then draws the panel used on the profile
+README: current streak, longest streak, total public contributions and a 30-day
+sparkline, in the same palette and type as profile-header.svg.
+
+The query asks for the user by login rather than for "viewer": in Actions the
+token belongs to the github-actions bot, so "viewer" would return the bot's
+calendar, not the profile's. Asking by login returns the public calendar, which
+is the number a visitor sees.
 
 Standard library only. Nothing is written unless the numbers look sane, so a
 failed API call can never overwrite a good file with an empty or zeroed one.
@@ -23,8 +28,8 @@ API = "https://api.github.com/graphql"
 OUT = Path(__file__).resolve().parents[1] / "streak.svg"
 
 QUERY = """
-query($from: DateTime!, $to: DateTime!) {
-  viewer {
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
@@ -49,11 +54,13 @@ def fetch_calendar():
     if not token:
         sys.exit("no token: set GH_TOKEN or GITHUB_TOKEN")
 
+    login = os.environ.get("GITHUB_REPOSITORY_OWNER") or "Alex0775edu"
     today = datetime.now(timezone.utc).date()
     start = today - timedelta(days=364)
     payload = {
         "query": QUERY,
         "variables": {
+            "login": login,
             "from": start.isoformat() + "T00:00:00Z",
             "to": today.isoformat() + "T23:59:59Z",
         },
@@ -74,7 +81,10 @@ def fetch_calendar():
     if body.get("errors"):
         sys.exit("graphql errors: %s" % json.dumps(body["errors"])[:500])
 
-    cal = body["data"]["viewer"]["contributionsCollection"]["contributionCalendar"]
+    user = body["data"].get("user")
+    if not user:
+        sys.exit("no user %r in the response" % login)
+    cal = user["contributionsCollection"]["contributionCalendar"]
     days = []
     for week in cal["weeks"]:
         for day in week["contributionDays"]:
