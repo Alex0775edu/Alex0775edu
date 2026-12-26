@@ -1,0 +1,43 @@
+name: Refresh streak block
+
+# Redraws streak.svg from GitHub's own contribution data, once a day and on
+# demand. Only the generated SVG is committed; nothing else in the repo changes.
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # daily, 03:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # read the repo, commit the regenerated streak.svg
+
+concurrency:
+  group: streak-block
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate streak.svg
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_streak.py
+
+      - name: Commit if the numbers changed
+        run: |
+          if git diff --quiet -- streak.svg; then
+            echo "streak.svg is unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add streak.svg
+          git commit -m "Refresh streak block"
+          git push
