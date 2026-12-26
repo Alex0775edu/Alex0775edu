@@ -16,36 +16,29 @@ A six-month internship in web development or AI/ML. My college has approved a si
 
 ## Live
 
-<table>
-<tr>
-<td width="50%" valign="top">
 <a href="https://skillsumresultsetu.vercel.app"><img src="shot-resultsetu.jpg" width="100%" alt="SkillSum ResultSetu home page"></a>
-<b>SkillSum ResultSetu</b><br>
-A college's results arrive as a messy Excel sheet. ResultSetu merges it into one clean result table, and the sheet is parsed in the browser, so no student data is uploaded anywhere. Python, FastAPI, vanilla JS, MIT licensed.<br>
-<a href="https://skillsumresultsetu.vercel.app">Live app</a> · <a href="https://github.com/Alex0775edu/skillsum_resultsetu">Code</a>
-</td>
-<td width="50%" valign="top">
+
+**SkillSum ResultSetu.** A college's results arrive as a messy Excel sheet. ResultSetu merges it into one clean result table, and the sheet is parsed in the browser, so no student data is uploaded anywhere. Python, FastAPI, vanilla JS, MIT licensed.
+
+[Live app](https://skillsumresultsetu.vercel.app) · [Code](https://github.com/Alex0775edu/skillsum_resultsetu)
+
 <a href="https://attendance-system-five-fawn.vercel.app"><img src="shot-attendance.jpg" width="100%" alt="SkillSum Attendance students directory"></a>
-<b>SkillSum Attendance</b><br>
-Attendance and student records for schools, colleges and coaching institutes: live dashboard, defaulter tracking, leave and holiday handling, offline-first PWA, and an Android build of the same app.<br>
-<a href="https://attendance-system-five-fawn.vercel.app">Web app</a> · <a href="https://github.com/Alex0775edu/SkillSum-Attendance-Releases">APK releases</a> · <a href="https://github.com/Alex0775edu/skillsumAMS">Code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+
+**SkillSum Attendance.** Attendance and student records for schools, colleges and coaching institutes: live dashboard, defaulter tracking, leave and holiday handling, offline-first PWA, and an Android build of the same app.
+
+[Web app](https://attendance-system-five-fawn.vercel.app) · [APK releases](https://github.com/Alex0775edu/SkillSum-Attendance-Releases) · [Code](https://github.com/Alex0775edu/skillsumAMS)
+
 <a href="https://skillsum.in"><img src="shot-skillsum.jpg" width="100%" alt="skillsum.in home page"></a>
-<b>skillsum.in</b><br>
-The site the SkillSum tools ship under: services, case studies and a contact form, in PHP.<br>
-<a href="https://skillsum.in">skillsum.in</a>
-</td>
-<td width="50%" valign="top">
+
+**skillsum.in.** The site the SkillSum tools ship under: services, case studies and a contact form, in PHP.
+
+[skillsum.in](https://skillsum.in)
+
 <a href="https://portfolio-aditya-main.vercel.app"><img src="shot-portfolio.jpg" width="100%" alt="Portfolio, featured projects section"></a>
-<b>Portfolio</b><br>
-What I have built and how, with the stack behind each project.<br>
-<a href="https://portfolio-aditya-main.vercel.app">portfolio-aditya-main.vercel.app</a>
-</td>
-</tr>
-</table>
+
+**Portfolio.** What I have built and how, with the stack behind each project.
+
+[portfolio-aditya-main.vercel.app](https://portfolio-aditya-main.vercel.app)
 
 ## Training
 
