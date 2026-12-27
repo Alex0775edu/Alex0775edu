@@ -141,7 +141,7 @@ def build_svg(current, longest, total, last30, updated):
         if not value:
             opacity = 0.14
         bars.append(
-            '<rect x="%d" y="%d" width="%d" height="%d" rx="2" fill="#2ec8de" opacity="%s"/>'
+            '<rect x="%d" y="%d" width="%d" height="%d" rx="2" fill="#ff3b30" opacity="%s"/>'
             % (x, y, w, height, opacity)
         )
     bars = "\n  ".join(bars)
@@ -153,24 +153,24 @@ def build_svg(current, longest, total, last30, updated):
     return """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="%s">
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1017"/>
-      <stop offset="1" stop-color="#0d1a1f"/>
+      <stop offset="0" stop-color="#050506"/>
+      <stop offset="1" stop-color="#120607"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.08" cy="0" r="0.9">
-      <stop offset="0" stop-color="#2ec8de" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#2ec8de" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff3b30" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 12.5px; letter-spacing: 2.6px; fill: #3ecfe6; }
+      .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 12.5px; letter-spacing: 2.6px; fill: #ff6b5e; }
       .num { font-family: Inter, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 600; letter-spacing: -0.5px; fill: #f3f7fa; }
-      .cap { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 11px; letter-spacing: 1.6px; fill: #74879a; }
-      .unit { font-family: Inter, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; font-size: 13px; fill: #a7b7c4; }
+      .cap { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 11px; letter-spacing: 1.6px; fill: #8a8a92; }
+      .unit { font-family: Inter, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; font-size: 13px; fill: #c9c9d1; }
     </style>
   </defs>
 
   <rect width="1200" height="160" rx="12" fill="url(#panel)"/>
   <rect width="1200" height="160" rx="12" fill="url(#glow)"/>
-  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#1b2a35" stroke-width="1"/>
+  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#2a0808" stroke-width="1"/>
 
   <text class="label" x="48" y="28">CONTRIBUTION ACTIVITY</text>
   <text class="cap" x="1152" y="28" text-anchor="end">UPDATED · %s</text>
@@ -188,7 +188,7 @@ def build_svg(current, longest, total, last30, updated):
   <g>
   %s
   </g>
-  <line x1="%d" y1="104.5" x2="%d" y2="104.5" stroke="#243541" stroke-width="1"/>
+  <line x1="%d" y1="104.5" x2="%d" y2="104.5" stroke="#3a0a0a" stroke-width="1"/>
   <text class="cap" x="%d" y="130" text-anchor="end">LAST 30 DAYS</text>
 </svg>
 """ % (alt, updated, current, longest, total, bars, x0 - 8, x0 + span + 2, x0 + span)
@@ -227,3 +227,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
