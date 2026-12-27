@@ -1,40 +1,39 @@
-<p align="center"><img src="profile-header.svg" width="100%" alt="Aditya Kumar — I build the record-keeping software schools actually run on."></p>
+<picture>
+  <source media="(max-width: 700px)" srcset="hero-mobile.svg">
+  <img src="hero.svg" alt="Aditya Kumar: pixel portrait and name banner. CSE diploma 2027, full-stack developer." width="100%">
+</picture>
 
-I write the software a school actually runs on: attendance registers, result sheets, student records. Diploma in Computer Science, 2024-2027.
+**Diploma in Computer Science, 2024-2027.** I build the record-keeping software a school actually runs on: attendance registers, result sheets, student records.
 
-Two of the tools below are live and in use. Everything linked here opens.
+**Available for a six-month internship** in web development or AI/ML. College-approved and in-office, full-time for the whole duration.
 
-<p align="center"><img src="streak.svg" width="100%" alt="Contribution activity: current streak, longest streak and public contributions in the last 12 months, refreshed daily."></p>
+**Live now:** [ResultSetu](https://skillsumresultsetu.vercel.app) · [Attendance](https://attendance-system-five-fawn.vercel.app) · [skillsum.in](https://skillsum.in)
 
-<sub>That block redraws itself once a day from GitHub's own contribution data. The live graph is at the bottom of this page.</sub>
+![Contribution activity: current streak, longest streak and public contributions in the last 12 months, refreshed daily.](streak.svg)
 
-## Looking for
-
-A six-month internship in web development or AI/ML. My college has approved a six-month in-office internship, so I can be on site full-time for the whole duration.
-
-[Resume (PDF)](https://portfolio-aditya-main.vercel.app/Aditya_Kumar_Resume.pdf)
+That block redraws itself once a day from GitHub's own contribution data. The live graph is at the bottom of this page.
 
 ## Live
 
-<a href="https://skillsumresultsetu.vercel.app"><img src="shot-resultsetu.jpg" width="100%" alt="SkillSum ResultSetu home page"></a>
+![SkillSum ResultSetu home page](shot-resultsetu.jpg)
 
 **SkillSum ResultSetu.** A college's results arrive as a messy Excel sheet. ResultSetu merges it into one clean result table, and the sheet is parsed in the browser, so no student data is uploaded anywhere. Python, FastAPI, vanilla JS, MIT licensed.
 
 [Live app](https://skillsumresultsetu.vercel.app) · [Code](https://github.com/Alex0775edu/skillsum_resultsetu)
 
-<a href="https://attendance-system-five-fawn.vercel.app"><img src="shot-attendance.jpg" width="100%" alt="SkillSum Attendance students directory"></a>
+![SkillSum Attendance students directory](shot-attendance.jpg)
 
 **SkillSum Attendance.** Attendance and student records for schools, colleges and coaching institutes: live dashboard, defaulter tracking, leave and holiday handling, offline-first PWA, and an Android build of the same app.
 
 [Web app](https://attendance-system-five-fawn.vercel.app) · [APK releases](https://github.com/Alex0775edu/SkillSum-Attendance-Releases) · [Code](https://github.com/Alex0775edu/skillsumAMS)
 
-<a href="https://skillsum.in"><img src="shot-skillsum.jpg" width="100%" alt="skillsum.in home page"></a>
+![skillsum.in home page](shot-skillsum.jpg)
 
 **skillsum.in.** The site the SkillSum tools ship under: services, case studies and a contact form, in PHP.
 
 [skillsum.in](https://skillsum.in)
 
-<a href="https://portfolio-aditya-main.vercel.app"><img src="shot-portfolio.jpg" width="100%" alt="Portfolio, featured projects section"></a>
+![Portfolio, featured projects section](shot-portfolio.jpg)
 
 **Portfolio.** What I have built and how, with the stack behind each project.
 
@@ -42,15 +41,15 @@ A six-month internship in web development or AI/ML. My college has approved a si
 
 ## Training
 
-**Techsima Solution Pvt. Ltd., Lucknow.** Two 45-day industrial trainings, both graded A++ on the certificate.
+Techsima Solution Pvt. Ltd., Lucknow. Two 45-day industrial trainings, both graded A++ on the certificate.
 
-- **PHP Web Development** (June–July 2026). Database-driven pages with PHP and MySQL: forms, validation, session handling, CRUD operations and admin panels.
+- **PHP Web Development** (June-July 2026). Database-driven pages with PHP and MySQL: forms, validation, session handling, CRUD operations and admin panels.
 - **Python with Django** (2025). Python fundamentals, then Django models, views, templates and routing, ending in a working project on the framework.
 
 ## Education
 
-- **Diploma in Computer Science and Engineering**, Mahamaya Polytechnic of Information Technology, Dhanapur, Chandauli (BTEUP), 2024–2027.
-- **ADCA**, Advanced Diploma in Computer Applications, EDGE Education, 2023–2024.
+- **Diploma in Computer Science and Engineering**, Mahamaya Polytechnic of Information Technology, Dhanapur, Chandauli (BTEUP), 2024-2027.
+- **ADCA**, Advanced Diploma in Computer Applications, EDGE Education, 2023-2024.
 
 ## Built, not hosted
 
@@ -81,8 +80,8 @@ One small Generative AI program a day, logged in public: a plain Gemini call, th
 
 ## Reach me
 
-aaditya0775@gmail.com · [LinkedIn](https://www.linkedin.com/in/aditya-kumar-cse/)
+aaditya0775@gmail.com · [LinkedIn](https://www.linkedin.com/in/aditya-kumar-cse/) · [Resume (PDF)](https://portfolio-aditya-main.vercel.app/Aditya_Kumar_Resume.pdf)
 
 I answer every email.
 
-The SkillSum tools ship under [SkillSum Innovations](https://skillsum.in).
+The SkillSum tools ship under SkillSum Innovations.
